@@ -1,0 +1,191 @@
+/* Foundations: Zones */
+"zone.maximieren" = "Maximize (Normal ↔ Full)";
+"zone.linkeHaelfte" = "Left Half";
+"zone.rechteHaelfte" = "Right Half";
+"zone.obereHaelfte" = "Top Half";
+"zone.untereHaelfte" = "Bottom Half";
+"zone.obenLinks" = "Top Left";
+"zone.obenRechts" = "Top Right";
+"zone.untenLinks" = "Bottom Left";
+"zone.untenRechts" = "Bottom Right";
+"zone.linkesDrittel" = "Left Third";
+"zone.mittleresDrittel" = "Center Third";
+"zone.rechtesDrittel" = "Right Third";
+"zone.linkeZweiDrittel" = "Left Two Thirds";
+"zone.rechteZweiDrittel" = "Right Two Thirds";
+
+/* Foundations: Zone target phrases for Snap Assist */
+"zone.ziel.maximieren" = "for the full screen";
+"zone.ziel.linkeHaelfte" = "for the left half";
+"zone.ziel.rechteHaelfte" = "for the right half";
+"zone.ziel.obereHaelfte" = "for the top half";
+"zone.ziel.untereHaelfte" = "for the bottom half";
+"zone.ziel.obenLinks" = "for the top left";
+"zone.ziel.obenRechts" = "for the top right";
+"zone.ziel.untenLinks" = "for the bottom left";
+"zone.ziel.untenRechts" = "for the bottom right";
+"zone.ziel.linkesDrittel" = "for the left third";
+"zone.ziel.mittleresDrittel" = "for the center third";
+"zone.ziel.rechtesDrittel" = "for the right third";
+"zone.ziel.linkeZweiDrittel" = "for the left two thirds";
+"zone.ziel.rechteZweiDrittel" = "for the right two thirds";
+
+/* Foundations & Shortcuts: Actions */
+"aktion.pfeil.links" = "Move Left – left half, or from left corner back to half";
+"aktion.pfeil.rechts" = "Move Right – right half, or from right corner back to half";
+"aktion.pfeil.hoch" = "Move Up – one step larger: corner, full, full screen";
+"aktion.pfeil.runter" = "Move Down – one step back, or minimize to Dock from bottom";
+"aktion.zentrieren" = "Center";
+"aktion.wiederherstellen" = "Restore";
+"aktion.naechsterBildschirm" = "Next Display";
+"aktion.vorherigerBildschirm" = "Previous Display";
+"aktion.kurz.pfeil.links" = "Move Left";
+"aktion.kurz.pfeil.rechts" = "Move Right";
+"aktion.kurz.pfeil.hoch" = "Move Up";
+"aktion.kurz.pfeil.runter" = "Move Down";
+
+/* Shortcut Recorder */
+"kuerzel.konflikt.kurz" = "Already used by %@";
+"kuerzel.aufnehmen.aufforderung" = "Press keys …";
+"kuerzel.aufnehmen.hilfe.aktiv" = "Press a new key combination or Esc to cancel";
+"kuerzel.aufnehmen.hilfe.inaktiv" = "Click to change the keyboard shortcut";
+"kuerzel.zuruecksetzen.hilfe" = "Reset to default";
+
+/* Fixed places */
+"plaetze.leer" = "No fixed places.";
+"plaetze.zone" = "Place";
+"plaetze.ausgeschlossen" = "Excluded";
+"plaetze.titel" = "Fixed Places";
+"plaetze.panel.knopf" = "Assign";
+"plaetze.fusszeile" = "When one of these apps opens a new window, Tile moves it to its place. Windows that are already open stay where they are. Excluded apps are left alone here, too.";
+
+/* Excluded Apps */
+"ausschluss.leer" = "No excluded apps.";
+"apps.entfernen.hilfe" = "Remove";
+"apps.entfernen.accessibility" = "Remove %@";
+"apps.appWaehlen" = "Choose App …";
+"apps.laufendeHinzufuegen" = "Add Running App";
+"apps.keineLaufenden" = "No other running apps";
+"ausschluss.titel" = "Excluded Apps";
+"ausschluss.fusszeile" = "Tile ignores windows of apps listed here — no layout bar, no edge snapping, no keyboard shortcuts, no split resizing, and no Snap Assist.";
+"ausschluss.panel.knopf" = "Exclude";
+
+/* Menu Bar */
+"menue.warnung.zugriffFehlt" = "⚠︎ Access missing — set up now …";
+"menue.warnung.kuerzelKonflikt.eins" = "1 shortcut used by another app — customize …";
+"menue.warnung.kuerzelKonflikt.mehrere" = "%lld shortcuts used by another app — customize …";
+"menue.warnung.konflikt.accessibility" = "Conflict";
+"menue.untermenue.viertel" = "Quarters";
+"menue.untermenue.drittel" = "Thirds";
+"menue.untermenue.bildschirm" = "Display";
+"menue.fugenMitziehen" = "Resize Neighboring Windows";
+"menue.einstellungen" = "Settings …";
+"menue.beenden" = "Quit Tile";
+
+/* Windows & Setup */
+"fenster.einrichtung.titel" = "Welcome to Tile";
+"fenster.einstellungen.titel" = "Tile – Settings";
+"einrichtung.willkommen" = "Welcome to Tile";
+"einrichtung.untertitel" = "Drag a window and drop it on the layout bar at the top — or at an edge or corner. Plus keyboard shortcuts just like on Windows.";
+"einrichtung.knopf.losGehts" = "Get Started";
+"einrichtung.knopf.spaeter" = "Later";
+"einrichtung.hinweis.menueleiste" = "Tile lives in the menu bar. Double-clicking the app opens Settings.";
+
+"einrichtung.schritt.bedienungshilfen.titel" = "Accessibility Access";
+"einrichtung.schritt.bedienungshilfen.erteilt" = "Granted — Tile can move and resize windows.";
+"einrichtung.schritt.bedienungshilfen.fehlt" = "Allows Tile to move windows of other apps. Enable “Tile” in the window that opens.";
+"einrichtung.schritt.bedienungshilfen.knopf" = "Allow Access …";
+
+"einrichtung.schritt.ziehenTile.titel" = "Edge Dragging: Tile";
+"einrichtung.schritt.ziehenTile.an" = "On — drag a window to an edge or corner; Tile shows a preview and snaps on release.";
+"einrichtung.schritt.ziehenTile.aus" = "Your macOS doesn’t tile on drag yet. Turn this on to let Tile handle it.";
+
+"ziehen.macOSKacheltNoch.titel" = "macOS is still tiling at the edges";
+"ziehen.macOSKacheltNoch.text" = "So they don’t both tile, Tile leaves the sides and corners, or the top edge, to macOS for now. The thirds along the bottom edge always stay with Tile. Once you turn it off, Tile snaps windows everywhere itself.";
+"einrichtung.knopf.ausschalten" = "Turn Off";
+
+"einrichtung.schritt.ziehenMacOS.titel" = "Edge Dragging: macOS";
+"einrichtung.schritt.ziehenMacOS.an" = "On — macOS tiles windows when dragged to an edge or corner.";
+"einrichtung.schritt.ziehenMacOS.aus" = "Off — “Turn On” restores Desktop & Dock → Windows to macOS defaults.";
+"einrichtung.knopf.einschalten" = "Turn On";
+
+"einrichtung.schritt.anmeldestart.titel" = "Launch at Login";
+"einrichtung.schritt.anmeldestart.nichtImProgramme" = "Available once Tile is in the Applications folder — move it there and open it from there.";
+"einrichtung.schritt.anmeldestart.bereit" = "Tile will run quietly in the background.";
+"einrichtung.schritt.anmeldestart.zustimmung" = "Disabled in Login Items — re-enable “Tile” there.";
+"einrichtung.hilfe.schreibtischDock" = "Open Desktop & Dock in System Settings";
+
+"einrichtung.ecken.titel" = "Hot Corner: %@";
+"einrichtung.ecken.text" = "Dragging a window there triggers the macOS Hot Corner action (e.g. Quick Note) instead of snapping to a quarter. In “Hot Corners …”, remove the action or require a modifier key.";
+"einrichtung.ecken.hilfe" = "Open Desktop & Dock — scroll down to “Hot Corners …”";
+
+"einrichtung.kuerzel.dannHoch" = "→ then ↑";
+"einrichtung.kuerzel.dannRunter" = "→ then ↓";
+"einrichtung.kuerzel.accessibility" = "Control Option Right Arrow: right half, then Up or Down Arrow: corner. Left Arrow: left half. Up Arrow: maximize";
+
+"einrichtung.schritt.bildschirmaufnahme.titel" = "Screen Recording (Optional)";
+"einrichtung.schritt.bildschirmaufnahme.erteilt" = "Granted — Snap Assist can display window previews.";
+"einrichtung.schritt.bildschirmaufnahme.fehlt" = "Only needed for window previews in Snap Assist. Without it, Tile shows app icons.";
+
+/* Settings */
+"einstellungen.tab.allgemein" = "General";
+"einstellungen.tab.kuerzel" = "Shortcuts";
+"einstellungen.tab.apps" = "Apps";
+"einstellungen.tab.einrichtung" = "Setup";
+
+"einstellungen.allgemein.eingerastet.titel" = "Snapped Windows";
+"einstellungen.allgemein.fugenMitziehen" = "Resize neighboring windows along shared edge";
+"einstellungen.allgemein.zuruecksetzenBeimWegziehen" = "Restore previous size when dragging away";
+"einstellungen.allgemein.eingerastet.fusszeile" = "Applies to windows snapped by Tile — with the mouse or via keyboard shortcuts.";
+
+"einstellungen.allgemein.ziehen.titel" = "Mouse Dragging";
+"einstellungen.allgemein.leiste" = "Show layout bar while dragging";
+"einstellungen.allgemein.leiste.erklaerung" = "A small handle appears at the top center. Drag the window there or hold still briefly and it opens into layouts — release on a tile.";
+"einstellungen.allgemein.ziehenAktiv" = "Snap windows when dragging to edges";
+"einstellungen.allgemein.ziehenAktiv.erklaerung" = "Left and right: half, corners: quarter, top: full, bottom: third.";
+"einstellungen.allgemein.haptik" = "Haptic click on Trackpad when snapping";
+"einstellungen.allgemein.eckenGroesse" = "Corner Size";
+
+"einstellungen.allgemein.snapAssist.titel" = "Snap Assist";
+"einstellungen.allgemein.snapAssist.aktiv" = "Suggest windows for the remaining space after snapping";
+"einstellungen.allgemein.snapAssist.nachKuerzel" = "Also suggest after keyboard shortcuts";
+"einstellungen.allgemein.snapAssist.vorschaubilder" = "Window previews instead of app icons";
+"einstellungen.allgemein.snapAssist.bildschirmaufnahmeHinweis" = "Requires “Screen Recording” permission.";
+"einstellungen.knopf.freigeben" = "Allow …";
+"einstellungen.allgemein.snapAssist.fusszeile" = "After snapping to a half, quarter, or third, Tile shows other open windows in the remaining space.";
+
+"einstellungen.allgemein.abstand.titel" = "Spacing";
+"einstellungen.allgemein.abstand.fuge" = "Gap between windows";
+"einstellungen.allgemein.abstand.randlos" = "none";
+
+"einstellungen.allgemein.start.titel" = "Startup";
+"einstellungen.allgemein.anmeldestart" = "Launch at Login";
+
+"einstellungen.kuerzel.aktiv" = "Enable keyboard shortcuts";
+"einstellungen.kuerzel.fusszeile" = "Arrows like on Windows: ⌃⌥→ snaps to the right half, then ⌃⌥↑ or ⌃⌥↓ moves into the top or bottom right corner, and ⌃⌥→ returns to the full half. ⌃⌥↑ always steps up — corner, maximized, then full screen like the green button — while ⌃⌥↓ steps back and minimizes from a bottom corner to the Dock (like ⌘M). ⌃⌥↩ toggles normal ↔ maximized. Move between displays with ⌃⌥⌘← / → — in full screen, the whole full-screen Space moves along.";
+"einstellungen.kuerzel.belegtVonAndererApp" = "used by another app";
+"einstellungen.kuerzel.konfliktBanner" = "This shortcut is already assigned to “%@”.";
+"einstellungen.kuerzel.zuruecksetzen" = "Restore Defaults";
+
+/* Snap Assist */
+"assist.ueberschrift" = "Which window %@?";
+"assist.hinweis.minimiert" = "Minimized";
+"assist.hinweis.ausgeblendet" = "Hidden";
+"assist.untertitel" = "Click or arrow keys · ↩ select · esc close";
+"assist.schliessen" = "Close";
+"assist.karte.accessibilityHint" = "Places this window into the remaining space";
+
+/* AppDelegate: Applications folder */
+"alert.programmeOrdner.titel" = "Move Tile to the Applications folder?";
+"alert.programmeOrdner.text" = "Tile is not running from the Applications folder. Moving it there ensures it persists across restarts and keeps its permissions.";
+"alert.programmeOrdner.bewegen" = "Move to Applications and Relaunch";
+"alert.programmeOrdner.spaeter" = "Later";
+"alert.programmeOrdner.fehlerTitel" = "Could Not Move Tile";
+
+/* Settings: Hot Corners & Storage Location */
+"ecke.obenLinks" = "Top Left";
+"ecke.obenRechts" = "Top Right";
+"ecke.untenLinks" = "Bottom Left";
+"ecke.untenRechts" = "Bottom Right";
+"speicherort.fehler.kopieren" = "Tile could not be copied to the Applications folder (%@). Drag Tile to “Applications” in the DMG window and open it from there.";
+"speicherort.fehler.starten" = "Tile is now in “%@”, but could not relaunch automatically. Please open it from there.";

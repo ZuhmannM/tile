@@ -1,0 +1,191 @@
+/* Grundlagen: Zonen */
+"zone.maximieren" = "Voll (normal ↔ voll)";
+"zone.linkeHaelfte" = "Linke Hälfte";
+"zone.rechteHaelfte" = "Rechte Hälfte";
+"zone.obereHaelfte" = "Obere Hälfte";
+"zone.untereHaelfte" = "Untere Hälfte";
+"zone.obenLinks" = "Oben links";
+"zone.obenRechts" = "Oben rechts";
+"zone.untenLinks" = "Unten links";
+"zone.untenRechts" = "Unten rechts";
+"zone.linkesDrittel" = "Linkes Drittel";
+"zone.mittleresDrittel" = "Mittleres Drittel";
+"zone.rechtesDrittel" = "Rechtes Drittel";
+"zone.linkeZweiDrittel" = "Linke zwei Drittel";
+"zone.rechteZweiDrittel" = "Rechte zwei Drittel";
+
+/* Grundlagen: Zonen-Zieltexte für Snap Assist */
+"zone.ziel.maximieren" = "auf den ganzen Bildschirm";
+"zone.ziel.linkeHaelfte" = "in die linke Hälfte";
+"zone.ziel.rechteHaelfte" = "in die rechte Hälfte";
+"zone.ziel.obereHaelfte" = "in die obere Hälfte";
+"zone.ziel.untereHaelfte" = "in die untere Hälfte";
+"zone.ziel.obenLinks" = "nach oben links";
+"zone.ziel.obenRechts" = "nach oben rechts";
+"zone.ziel.untenLinks" = "nach unten links";
+"zone.ziel.untenRechts" = "nach unten rechts";
+"zone.ziel.linkesDrittel" = "ins linke Drittel";
+"zone.ziel.mittleresDrittel" = "ins mittlere Drittel";
+"zone.ziel.rechtesDrittel" = "ins rechte Drittel";
+"zone.ziel.linkeZweiDrittel" = "in die linken zwei Drittel";
+"zone.ziel.rechteZweiDrittel" = "in die rechten zwei Drittel";
+
+/* Grundlagen & Tastenkürzel: Aktionen */
+"aktion.pfeil.links" = "Nach links – linke Hälfte, aus der Ecke links zurück auf die Hälfte";
+"aktion.pfeil.rechts" = "Nach rechts – rechte Hälfte, aus der Ecke rechts zurück auf die Hälfte";
+"aktion.pfeil.hoch" = "Nach oben – Stufe größer: Ecke, voll, Vollbild";
+"aktion.pfeil.runter" = "Nach unten – Stufe zurück, unten angekommen ins Dock";
+"aktion.zentrieren" = "Zentrieren";
+"aktion.wiederherstellen" = "Wiederherstellen";
+"aktion.naechsterBildschirm" = "Nächster Bildschirm";
+"aktion.vorherigerBildschirm" = "Vorheriger Bildschirm";
+"aktion.kurz.pfeil.links" = "Nach links";
+"aktion.kurz.pfeil.rechts" = "Nach rechts";
+"aktion.kurz.pfeil.hoch" = "Nach oben";
+"aktion.kurz.pfeil.runter" = "Nach unten";
+
+/* Kürzelaufnahme */
+"kuerzel.konflikt.kurz" = "Bereits belegt von %@";
+"kuerzel.aufnehmen.aufforderung" = "Tasten drücken …";
+"kuerzel.aufnehmen.hilfe.aktiv" = "Neue Tastenkombination drücken oder Esc zum Abbrechen";
+"kuerzel.aufnehmen.hilfe.inaktiv" = "Klicken, um das Tastenkürzel zu ändern";
+"kuerzel.zuruecksetzen.hilfe" = "Auf Standard zurücksetzen";
+
+/* Feste Plätze */
+"plaetze.leer" = "Keine festen Plätze.";
+"plaetze.zone" = "Platz";
+"plaetze.ausgeschlossen" = "Ausgeschlossen";
+"plaetze.titel" = "Feste Plätze";
+"plaetze.panel.knopf" = "Zuordnen";
+"plaetze.fusszeile" = "Öffnet eine dieser Apps ein neues Fenster, setzt Tile es an seinen Platz. Schon offene Fenster bleiben, wo sie sind. Ausgeschlossene Apps fasst Tile auch hier nicht an.";
+
+/* App-Ausschlussliste */
+"ausschluss.leer" = "Keine Apps ausgeschlossen.";
+"apps.entfernen.hilfe" = "Entfernen";
+"apps.entfernen.accessibility" = "%@ entfernen";
+"apps.appWaehlen" = "App wählen …";
+"apps.laufendeHinzufuegen" = "Laufende App hinzufügen";
+"apps.keineLaufenden" = "Keine weiteren laufenden Apps";
+"ausschluss.titel" = "Ausgeschlossene Apps";
+"ausschluss.fusszeile" = "Tile ignoriert Fenster der hier aufgeführten Apps – keine Vorauswahl-Leiste, kein Einrasten am Rand, keine Tastenkürzel, kein Fugen-Mitziehen und kein Snap Assist.";
+"ausschluss.panel.knopf" = "Ausschließen";
+
+/* Menüleiste */
+"menue.warnung.zugriffFehlt" = "⚠︎ Zugriff fehlt – jetzt einrichten …";
+"menue.warnung.kuerzelKonflikt.eins" = "1 Tastenkürzel von anderer App belegt – anpassen …";
+"menue.warnung.kuerzelKonflikt.mehrere" = "%lld Tastenkürzel von anderer App belegt – anpassen …";
+"menue.warnung.konflikt.accessibility" = "Konflikt";
+"menue.untermenue.viertel" = "Viertel";
+"menue.untermenue.drittel" = "Drittel";
+"menue.untermenue.bildschirm" = "Bildschirm";
+"menue.fugenMitziehen" = "Nachbarfenster mitziehen";
+"menue.einstellungen" = "Einstellungen …";
+"menue.beenden" = "Tile beenden";
+
+/* Fenster & Einrichtung */
+"fenster.einrichtung.titel" = "Willkommen bei Tile";
+"fenster.einstellungen.titel" = "Tile – Einstellungen";
+"einrichtung.willkommen" = "Willkommen bei Tile";
+"einrichtung.untertitel" = "Zieh ein Fenster und leg es oben auf der Vorauswahl-Leiste ab – oder am Rand und in den Ecken. Dazu kommen Tastenkürzel wie unter Windows.";
+"einrichtung.knopf.losGehts" = "Los geht’s";
+"einrichtung.knopf.spaeter" = "Später";
+"einrichtung.hinweis.menueleiste" = "Tile sitzt oben in der Menüleiste. Ein Doppelklick auf die App öffnet die Einstellungen.";
+
+"einrichtung.schritt.bedienungshilfen.titel" = "Zugriff auf Bedienungshilfen";
+"einrichtung.schritt.bedienungshilfen.erteilt" = "Erteilt – Tile darf Fenster verschieben.";
+"einrichtung.schritt.bedienungshilfen.fehlt" = "Damit Tile Fenster anderer Apps verschieben darf. Im Fenster, das sich öffnet, „Tile“ einschalten.";
+"einrichtung.schritt.bedienungshilfen.knopf" = "Zugriff erlauben …";
+
+"einrichtung.schritt.ziehenTile.titel" = "Ziehen an den Rand: Tile";
+"einrichtung.schritt.ziehenTile.an" = "An – Fenster an den Rand oder in eine Ecke ziehen, Tile zeigt eine Vorschau und rastet beim Loslassen ein.";
+"einrichtung.schritt.ziehenTile.aus" = "Dein macOS kachelt beim Ziehen noch nicht selbst. Einschalten, dann übernimmt Tile das.";
+
+"ziehen.macOSKacheltNoch.titel" = "Am Rand kachelt gerade noch macOS";
+"ziehen.macOSKacheltNoch.text" = "Damit nicht beide kacheln, überlässt Tile macOS solange die Seiten und Ecken bzw. den oberen Rand. Die Drittel am unteren Rand bleiben immer bei Tile. Nach dem Ausschalten rastet Tile überall selbst ein.";
+"einrichtung.knopf.ausschalten" = "Ausschalten";
+
+"einrichtung.schritt.ziehenMacOS.titel" = "Ziehen an den Rand: macOS";
+"einrichtung.schritt.ziehenMacOS.an" = "An – Fenster an den Rand oder in eine Ecke ziehen teilt macOS auf.";
+"einrichtung.schritt.ziehenMacOS.aus" = "Aus – „Einschalten“ stellt Schreibtisch & Dock → Fenster wieder auf die macOS-Werkseinstellung.";
+"einrichtung.knopf.einschalten" = "Einschalten";
+
+"einrichtung.schritt.anmeldestart.titel" = "Bei der Anmeldung starten";
+"einrichtung.schritt.anmeldestart.nichtImProgramme" = "Geht erst, wenn Tile im Programme-Ordner liegt – zieh es dorthin und öffne es von dort.";
+"einrichtung.schritt.anmeldestart.bereit" = "Tile läuft dann immer still im Hintergrund.";
+"einrichtung.schritt.anmeldestart.zustimmung" = "Unter Anmeldeobjekte abgeschaltet – dort „Tile“ wieder einschalten.";
+"einrichtung.hilfe.schreibtischDock" = "Schreibtisch & Dock in den Systemeinstellungen öffnen";
+
+"einrichtung.ecken.titel" = "Aktive Ecke %@";
+"einrichtung.ecken.text" = "Ziehst du ein Fenster dorthin, startet macOS die Ecken-Aktion (z. B. Launchpad) statt des Viertels. Unter „Aktive Ecken …“ die Aktion entfernen oder eine Taste dazu verlangen.";
+"einrichtung.ecken.hilfe" = "Schreibtisch & Dock öffnen – ganz unten „Aktive Ecken …“";
+
+"einrichtung.kuerzel.dannHoch" = "→ dann ↑";
+"einrichtung.kuerzel.dannRunter" = "→ dann ↓";
+"einrichtung.kuerzel.accessibility" = "Control Option Pfeil rechts: rechte Hälfte, danach Pfeil hoch oder runter: Ecke. Pfeil links: linke Hälfte. Pfeil hoch: maximieren";
+
+"einrichtung.schritt.bildschirmaufnahme.titel" = "Bildschirmaufnahme (freiwillig)";
+"einrichtung.schritt.bildschirmaufnahme.erteilt" = "Erteilt – Snap Assist kann Vorschaubilder zeigen.";
+"einrichtung.schritt.bildschirmaufnahme.fehlt" = "Nur für Vorschaubilder im Snap Assist. Ohne sie zeigt Tile App-Symbole.";
+
+/* Einstellungen */
+"einstellungen.tab.allgemein" = "Allgemein";
+"einstellungen.tab.kuerzel" = "Tastenkürzel";
+"einstellungen.tab.apps" = "Apps";
+"einstellungen.tab.einrichtung" = "Einrichtung";
+
+"einstellungen.allgemein.eingerastet.titel" = "Eingerastete Fenster";
+"einstellungen.allgemein.fugenMitziehen" = "Nachbarfenster an der Mittellinie mitziehen";
+"einstellungen.allgemein.zuruecksetzenBeimWegziehen" = "Beim Wegziehen die alte Größe zurückholen";
+"einstellungen.allgemein.eingerastet.fusszeile" = "Gilt für Fenster, die Tile eingerastet hat – mit der Maus oder per Tastenkürzel.";
+
+"einstellungen.allgemein.ziehen.titel" = "Ziehen mit der Maus";
+"einstellungen.allgemein.leiste" = "Vorauswahl-Leiste beim Ziehen zeigen";
+"einstellungen.allgemein.leiste.erklaerung" = "Oben in der Mitte erscheint ein kleiner Griff. Fenster dorthin ziehen oder kurz stillhalten, dann klappt er zu Layouts auf – auf einer Kachel loslassen.";
+"einstellungen.allgemein.ziehenAktiv" = "Beim Ziehen an den Rand einrasten";
+"einstellungen.allgemein.ziehenAktiv.erklaerung" = "Links und rechts: Hälfte, Ecken: Viertel, oben: voll, unten: Drittel.";
+"einstellungen.allgemein.haptik" = "Fühlbarer Klick auf dem Trackpad beim Einrasten";
+"einstellungen.allgemein.eckenGroesse" = "Größe der Ecken";
+
+"einstellungen.allgemein.snapAssist.titel" = "Snap Assist";
+"einstellungen.allgemein.snapAssist.aktiv" = "Nach dem Einrasten Fenster für die freie Seite vorschlagen";
+"einstellungen.allgemein.snapAssist.nachKuerzel" = "Auch nach Tastenkürzeln vorschlagen";
+"einstellungen.allgemein.snapAssist.vorschaubilder" = "Vorschaubilder statt App-Symbolen";
+"einstellungen.allgemein.snapAssist.bildschirmaufnahmeHinweis" = "Braucht die Freigabe „Bildschirmaufnahme“.";
+"einstellungen.knopf.freigeben" = "Freigeben …";
+"einstellungen.allgemein.snapAssist.fusszeile" = "Nach dem Einrasten in eine Hälfte, ein Viertel oder ein Drittel zeigt Tile im freien Bereich die übrigen Fenster.";
+
+"einstellungen.allgemein.abstand.titel" = "Abstand";
+"einstellungen.allgemein.abstand.fuge" = "Fuge zwischen Fenstern";
+"einstellungen.allgemein.abstand.randlos" = "randlos";
+
+"einstellungen.allgemein.start.titel" = "Start";
+"einstellungen.allgemein.anmeldestart" = "Bei der Anmeldung starten";
+
+"einstellungen.kuerzel.aktiv" = "Tastenkürzel aktiv";
+"einstellungen.kuerzel.fusszeile" = "Pfeile wie unter Windows: ⌃⌥→ setzt das Fenster in die rechte Hälfte, danach ⌃⌥↑ oder ⌃⌥↓ in die Ecke oben oder unten rechts, und ⌃⌥→ aus der Ecke wieder auf die ganze Hälfte. ⌃⌥↑ macht immer eine Stufe größer – Ecke, voll und zuletzt Vollbild wie der grüne Knopf –, ⌃⌥↓ nimmt den letzten Schritt zurück und legt ein Fenster aus der Ecke unten ins Dock (wie ⌘M). ⌃⌥↩ schaltet normal ↔ voll. Auf den anderen Bildschirm nur mit ⌃⌥⌘← / → – im Vollbild zieht der ganze Vollbild-Schreibtisch mit um.";
+"einstellungen.kuerzel.belegtVonAndererApp" = "von anderer App belegt";
+"einstellungen.kuerzel.konfliktBanner" = "Dieses Tastenkürzel ist bereits für „%@“ vergeben.";
+"einstellungen.kuerzel.zuruecksetzen" = "Standard wiederherstellen";
+
+/* Snap Assist */
+"assist.ueberschrift" = "Welches Fenster %@?";
+"assist.hinweis.minimiert" = "Minimiert";
+"assist.hinweis.ausgeblendet" = "Ausgeblendet";
+"assist.untertitel" = "Klicken oder Pfeiltasten · ↩ übernehmen · esc schließen";
+"assist.schliessen" = "Schließen";
+"assist.karte.accessibilityHint" = "Setzt dieses Fenster in den freien Bereich";
+
+/* AppDelegate: Programme-Ordner */
+"alert.programmeOrdner.titel" = "Tile in den Programme-Ordner legen?";
+"alert.programmeOrdner.text" = "Tile läuft gerade nicht aus dem Programme-Ordner. Dort bleibt es nach einem Neustart erhalten und behält seine Freigaben.";
+"alert.programmeOrdner.bewegen" = "In „Programme“ legen und neu starten";
+"alert.programmeOrdner.spaeter" = "Später";
+"alert.programmeOrdner.fehlerTitel" = "Nicht ganz geklappt";
+
+/* Einstellungen: Aktive Ecken & Speicherort */
+"ecke.obenLinks" = "oben links";
+"ecke.obenRechts" = "oben rechts";
+"ecke.untenLinks" = "unten links";
+"ecke.untenRechts" = "unten rechts";
+"speicherort.fehler.kopieren" = "Tile konnte nicht in den Programme-Ordner kopiert werden (%@). Zieh Tile im DMG-Fenster auf „Programme“ und öffne es dort.";
+"speicherort.fehler.starten" = "Tile liegt jetzt in „%@“, ließ sich aber nicht von selbst starten. Bitte dort öffnen.";

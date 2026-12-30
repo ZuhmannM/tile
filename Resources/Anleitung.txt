@@ -1,0 +1,73 @@
+So installierst du Tile
+=========================
+
+Tile ordnet Fenster mit der Maus und per Tastenkürzel an – wie unter Windows:
+Hälften, Ecken, voll, Vollbild. Braucht macOS 14 (Sonoma) oder neuer, läuft auf
+Apple-Chip und Intel.
+
+
+1. Installieren
+   Ziehe „Tile“ hier im Fenster auf den Ordner „Programme“.
+
+
+[[NUR-OHNE-NOTARISIERUNG]]
+2. Erster Start
+   Öffne Tile aus dem Programme-Ordner. Beim ersten Mal meldet macOS, dass es
+   die App nicht überprüfen konnte – sie kommt nicht aus dem App Store. So öffnest
+   du sie trotzdem (nur dieses eine Mal):
+     – Systemeinstellungen → Datenschutz & Sicherheit
+     – ganz nach unten scrollen bis „Tile wurde blockiert …“
+     – „Trotzdem öffnen“ klicken und mit Passwort oder Touch ID bestätigen
+   (Auf macOS 14: alternativ Rechtsklick auf Tile → Öffnen → Öffnen.)
+
+
+[[ENDE]]
+3. Einrichten – ein Fenster führt dich durch
+   – „Zugriff erlauben …“ → in der Liste „Bedienungshilfen“ den Schalter bei
+     „Tile“ einschalten. Damit darf Tile Fenster verschieben.
+   – „Bei der Anmeldung starten“ an lassen.
+   Danach sitzt Tile oben in der Menüleiste (Symbol mit zwei Fenstern).
+
+
+4. So geht's     (⌃ = ctrl,  ⌥ = option/alt,  ⌘ = cmd)
+
+   ⌃⌥→  /  ⌃⌥←        rechte / linke Hälfte
+   danach ⌃⌥↑ / ⌃⌥↓    Ecke oben / unten
+                        (⌃⌥→ bzw. ⌃⌥← holt aus der Ecke zurück auf die Hälfte)
+   ⌃⌥↑                 eine Stufe größer: Ecke → voll → Vollbild
+   ⌃⌥↓                 eine Stufe zurück – aus der Ecke unten: ins Dock (wie ⌘M)
+   ⌃⌥↩                 normal ↔ voll
+   ⌃⌥⌘→  /  ⌃⌥⌘←      auf den anderen Bildschirm – auch im Vollbild:
+                        der ganze Vollbild-Schreibtisch zieht mit um
+
+   Zwei Fenster nebeneinander: an der Mittellinie ziehen – das andere Fenster
+   geht mit, ohne Lücke.
+
+   Vorauswahl-Leiste: Ziehst du ein Fenster, erscheint oben in der Mitte ein
+   kleiner Griff. Zieh das Fenster dorthin oder halte kurz still, dann klappt er
+   zu Layouts auf (Hälften, Drittel, Viertel …). Auf einer Kachel loslassen – fertig.
+
+   Ränder: Fenster nach links oder rechts ziehen = Hälfte, in eine Ecke = Viertel,
+   nach oben = voll, nach unten = Drittel.
+
+   Ab macOS 15 kachelt macOS am Rand ab Werk selbst. Solange das an ist, hält Tile
+   sich an den Seiten und Ecken bzw. oben zurück; die Drittel unten bleiben immer
+   bei Tile. Soll Tile ganz übernehmen: Einstellungen → Allgemein → „Am Rand
+   kachelt gerade noch macOS“ → „Ausschalten“. Die Leiste geht in beiden Fällen.
+
+   Feste Plätze: Soll eine App immer an derselben Stelle aufgehen (z. B.
+   Notizen oben links), ordne sie unter Einstellungen → Apps einer Zone zu.
+   Neue Fenster dieser App setzt Tile dann dorthin; offene bleiben, wo sie sind.
+
+   Bildschirmaufnahme: Tile fragt danach nur, wenn du in den Einstellungen
+   „Vorschaubilder statt App-Symbolen“ einschaltest (für kleine Fensterbilder
+   im Snap Assist). Ab Werk ist das aus – dann fragt Tile nie danach.
+
+   Alle Kürzel und Schalter: Tile-Symbol in der Menüleiste → Einstellungen …
+   Nutzt schon eine andere App (z. B. Magnet, Rectangle) dieselben Kürzel, steht
+   das dort unter „Tastenkürzel“.
+
+
+5. Entfernen
+   Tile-Symbol in der Menüleiste → „Tile beenden“, dann Tile aus dem
+   Programme-Ordner in den Papierkorb ziehen.

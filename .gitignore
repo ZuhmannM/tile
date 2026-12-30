@@ -1,0 +1,26 @@
+# Swift Package Manager / Build
+.build/
+build/
+dist/
+.swiftpm/
+*.xcodeproj/xcuserdata/
+DerivedData/
+
+# macOS
+.DS_Store
+
+# Signing / Secrets
+*.p12
+*.cer
+*.mobileprovision
+.env*
+
+# Keys, certificates, build products, local tooling
+*.p8
+*.key
+*.pem
+*.certSigningRequest
+*.dmg
+*.dSYM
+.claude/
+xcuserdata/
