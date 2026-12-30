@@ -57,19 +57,20 @@ codesign --verify --strict --verbose=1 "$APP"
 echo "▸ DMG"
 mkdir -p "$STAGE"
 cp -R "$APP" "$STAGE/"
-ln -s /Applications "$STAGE/Programme"
+ln -s /Applications "$STAGE/Applications"
 # Anleitung: Schritt „Trotzdem öffnen“ nur, wenn nicht notarisiert wird; danach durchnummerieren.
-python3 - "$STAGE/So installierst du Tile.txt" "${NOTAR_PROFIL:+notarisiert}" <<'PY'
+python3 - "$STAGE" "${NOTAR_PROFIL:+notarisiert}" <<'PY'
 import re, sys
-ziel, notarisiert = sys.argv[1], sys.argv[2] == "notarisiert"
-s = open("Resources/Anleitung.txt").read()
-if notarisiert:
-    s = re.sub(r"\[\[NUR-OHNE-NOTARISIERUNG\]\]\n.*?\[\[ENDE\]\]\n", "", s, flags=re.S)
-    n = iter(range(1, 20))
-    s = re.sub(r"^(\d+)\. ", lambda m: f"{next(n)}. ", s, flags=re.M)
-else:
-    s = s.replace("[[NUR-OHNE-NOTARISIERUNG]]\n", "").replace("[[ENDE]]\n", "")
-open(ziel, "w").write(s)
+ordner, notarisiert = sys.argv[1], sys.argv[2] == "notarisiert"
+for quelle, ziel in [("ReadMe.txt", "How to Install.txt"), ("Anleitung.txt", "Anleitung (Deutsch).txt")]:
+    s = open(f"Resources/{quelle}", encoding="utf-8").read()
+    if notarisiert:
+        s = re.sub(r"\[\[NUR-OHNE-NOTARISIERUNG\]\]\n.*?\[\[ENDE\]\]\n", "", s, flags=re.S)
+        n = iter(range(1, 20))
+        s = re.sub(r"^(\d+)\. ", lambda m: f"{next(n)}. ", s, flags=re.M)
+    else:
+        s = s.replace("[[NUR-OHNE-NOTARISIERUNG]]\n", "").replace("[[ENDE]]\n", "")
+    open(f"{ordner}/{ziel}", "w", encoding="utf-8").write(s)
 PY
 hdiutil create -volname "Tile" -srcfolder "$STAGE" -ov -format UDZO "$DMG" >/dev/null
 rm -rf "$STAGE"

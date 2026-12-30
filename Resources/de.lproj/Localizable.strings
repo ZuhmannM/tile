@@ -187,5 +187,5 @@
 "ecke.obenRechts" = "oben rechts";
 "ecke.untenLinks" = "unten links";
 "ecke.untenRechts" = "unten rechts";
-"speicherort.fehler.kopieren" = "Tile konnte nicht in den Programme-Ordner kopiert werden (%@). Zieh Tile im DMG-Fenster auf „Programme“ und öffne es dort.";
+"speicherort.fehler.kopieren" = "Tile konnte nicht in den Programme-Ordner kopiert werden (%@). Zieh Tile im DMG-Fenster auf „Applications“ und öffne es dort.";
 "speicherort.fehler.starten" = "Tile liegt jetzt in „%@“, ließ sich aber nicht von selbst starten. Bitte dort öffnen.";

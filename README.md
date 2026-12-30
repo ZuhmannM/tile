@@ -12,7 +12,7 @@ A menu bar window manager for macOS: drag windows onto layouts, edges and corner
 - **Snap Assist:** after snapping, pick another window for the remaining space. Window previews are optional and need Screen Recording permission.
 - **Shared edges:** resize one of two neighboring windows and the other follows.
 - **Fixed places** for new windows of chosen apps, **excluded apps**, optional gaps between windows, launch at login.
-- English and German interface.
+- English interface, with German on Macs set to German. To pick one yourself: System Settings → General → Language & Region → Applications.
 
 ## Requirements
 
@@ -44,6 +44,10 @@ Tile needs **Accessibility** access to move and resize other apps' windows: Syst
 - Tile uses **private macOS interfaces** (`_AXUIElementGetWindow`, `CGSCopySpacesForWindows` and related). It is not suitable for the App Store, and a macOS update can break it.
 - macOS 15 and later tile windows at the screen edges themselves. While that is on, Tile leaves those edges to macOS. **At the press of a button** ("Turn Off" / "Turn On"), Tile changes the `com.apple.WindowManager` preferences `EnableTilingByEdgeDrag`, `EnableTopTilingByEdgeDrag` and `EnableTilingOptionAccelerator`.
 
+## Contributing
+
+Identifiers and code comments are mostly in German. Interface texts live in `Resources/en.lproj` and `Resources/de.lproj`; a new text needs an entry in both.
+
 ## License
 
 [MIT](LICENSE)
@@ -55,5 +59,7 @@ Tile needs **Accessibility** access to move and resize other apps' windows: Syst
 Tile ist ein Fenstermanager für die macOS-Menüleiste: Fenster auf Layouts, Ränder und Ecken ziehen oder per Tastenkürzel anordnen, mit Snap Assist, gemeinsamen Fugen und festen Plätzen für Apps.
 
 Voraussetzung ist macOS 14 oder neuer. Bauen und installieren: `./scripts/baue.sh --installieren`. Danach unter Systemeinstellungen → Datenschutz & Sicherheit → Bedienungshilfen den Schalter bei „Tile“ einschalten.
+
+Die Oberfläche ist englisch, auf einem deutsch eingestellten Mac deutsch.
 
 Tile nutzt private macOS-Schnittstellen (kein App Store) und ändert auf Knopfdruck die Kachel-Einstellungen von `com.apple.WindowManager`. Code und Kommentare sind überwiegend auf Deutsch.

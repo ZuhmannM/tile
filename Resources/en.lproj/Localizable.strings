@@ -46,7 +46,7 @@
 
 /* Shortcut Recorder */
 "kuerzel.konflikt.kurz" = "Already used by %@";
-"kuerzel.aufnehmen.aufforderung" = "Press keys …";
+"kuerzel.aufnehmen.aufforderung" = "Press keys…";
 "kuerzel.aufnehmen.hilfe.aktiv" = "Press a new key combination or Esc to cancel";
 "kuerzel.aufnehmen.hilfe.inaktiv" = "Click to change the keyboard shortcut";
 "kuerzel.zuruecksetzen.hilfe" = "Reset to default";
@@ -63,7 +63,7 @@
 "ausschluss.leer" = "No excluded apps.";
 "apps.entfernen.hilfe" = "Remove";
 "apps.entfernen.accessibility" = "Remove %@";
-"apps.appWaehlen" = "Choose App …";
+"apps.appWaehlen" = "Choose App…";
 "apps.laufendeHinzufuegen" = "Add Running App";
 "apps.keineLaufenden" = "No other running apps";
 "ausschluss.titel" = "Excluded Apps";
@@ -71,15 +71,15 @@
 "ausschluss.panel.knopf" = "Exclude";
 
 /* Menu Bar */
-"menue.warnung.zugriffFehlt" = "⚠︎ Access missing — set up now …";
-"menue.warnung.kuerzelKonflikt.eins" = "1 shortcut used by another app — customize …";
-"menue.warnung.kuerzelKonflikt.mehrere" = "%lld shortcuts used by another app — customize …";
+"menue.warnung.zugriffFehlt" = "⚠︎ Access missing — set up now…";
+"menue.warnung.kuerzelKonflikt.eins" = "1 shortcut used by another app — customize…";
+"menue.warnung.kuerzelKonflikt.mehrere" = "%lld shortcuts used by another app — customize…";
 "menue.warnung.konflikt.accessibility" = "Conflict";
 "menue.untermenue.viertel" = "Quarters";
 "menue.untermenue.drittel" = "Thirds";
 "menue.untermenue.bildschirm" = "Display";
 "menue.fugenMitziehen" = "Resize Neighboring Windows";
-"menue.einstellungen" = "Settings …";
+"menue.einstellungen" = "Settings…";
 "menue.beenden" = "Quit Tile";
 
 /* Windows & Setup */
@@ -94,7 +94,7 @@
 "einrichtung.schritt.bedienungshilfen.titel" = "Accessibility Access";
 "einrichtung.schritt.bedienungshilfen.erteilt" = "Granted — Tile can move and resize windows.";
 "einrichtung.schritt.bedienungshilfen.fehlt" = "Allows Tile to move windows of other apps. Enable “Tile” in the window that opens.";
-"einrichtung.schritt.bedienungshilfen.knopf" = "Allow Access …";
+"einrichtung.schritt.bedienungshilfen.knopf" = "Allow Access…";
 
 "einrichtung.schritt.ziehenTile.titel" = "Edge Dragging: Tile";
 "einrichtung.schritt.ziehenTile.an" = "On — drag a window to an edge or corner; Tile shows a preview and snaps on release.";
@@ -116,8 +116,8 @@
 "einrichtung.hilfe.schreibtischDock" = "Open Desktop & Dock in System Settings";
 
 "einrichtung.ecken.titel" = "Hot Corner: %@";
-"einrichtung.ecken.text" = "Dragging a window there triggers the macOS Hot Corner action (e.g. Quick Note) instead of snapping to a quarter. In “Hot Corners …”, remove the action or require a modifier key.";
-"einrichtung.ecken.hilfe" = "Open Desktop & Dock — scroll down to “Hot Corners …”";
+"einrichtung.ecken.text" = "Dragging a window there triggers the macOS Hot Corner action (e.g. Quick Note) instead of snapping to a quarter. In “Hot Corners…”, remove the action or require a modifier key.";
+"einrichtung.ecken.hilfe" = "Open Desktop & Dock — scroll down to “Hot Corners…”";
 
 "einrichtung.kuerzel.dannHoch" = "→ then ↑";
 "einrichtung.kuerzel.dannRunter" = "→ then ↓";
@@ -151,7 +151,7 @@
 "einstellungen.allgemein.snapAssist.nachKuerzel" = "Also suggest after keyboard shortcuts";
 "einstellungen.allgemein.snapAssist.vorschaubilder" = "Window previews instead of app icons";
 "einstellungen.allgemein.snapAssist.bildschirmaufnahmeHinweis" = "Requires “Screen Recording” permission.";
-"einstellungen.knopf.freigeben" = "Allow …";
+"einstellungen.knopf.freigeben" = "Allow…";
 "einstellungen.allgemein.snapAssist.fusszeile" = "After snapping to a half, quarter, or third, Tile shows other open windows in the remaining space.";
 
 "einstellungen.allgemein.abstand.titel" = "Spacing";

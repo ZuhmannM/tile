@@ -7,7 +7,7 @@ Apple-Chip und Intel.
 
 
 1. Installieren
-   Ziehe „Tile“ hier im Fenster auf den Ordner „Programme“.
+   Ziehe „Tile“ hier im Fenster auf den Ordner „Applications“ (Programme).
 
 
 [[NUR-OHNE-NOTARISIERUNG]]

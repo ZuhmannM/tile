@@ -21,13 +21,13 @@ enum Bildausgabe {
         modell.karten = beispiele.enumerated().map { i, b in
             AssistKarte(id: CGWindowID(i + 1), titel: b.0, appName: b.1,
                         symbol: symbole.isEmpty ? NSApp.applicationIconImage : symbole[i % symbole.count],
-                        bild: nil, hinweis: i == 4 ? "Minimiert" : nil)
+                        bild: nil, hinweis: i == 4 ? L("assist.hinweis.minimiert") : nil)
         }
         let flaeche = CGSize(width: 756 - 76, height: 945 - 76 - 64)
         let raster = AssistRaster.aufteilung(anzahl: modell.karten.count, flaeche: flaeche)
         modell.spalten = raster.spalten
         modell.karte = raster.karte
-        modell.ueberschrift = "Welches Fenster \(Zone.rechteHaelfte.zielText)?"
+        modell.ueberschrift = L("assist.ueberschrift", Zone.rechteHaelfte.zielText)
         modell.auswahl = 1
 
         // Wunschgrößen der Fenster – die Fenster werden nie höher als der Bildschirm.
