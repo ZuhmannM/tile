@@ -39,9 +39,9 @@ TILE_NOTAR_PROFIL=<profile> ./scripts/verpacken.sh
 
 Tile needs **Accessibility** access to move and resize other apps' windows. The setup window takes you there: turn on Tile in System Settings → Privacy & Security → Accessibility.
 
-### The warnings on macOS 27
+### The warnings on macOS 27.3 and later
 
-macOS 27 calls this list **System & App Protection Override** and shows strong warnings when you turn Tile on:
+macOS 27.3 calls this list **System & App Protection Override** and shows strong warnings when you turn Tile on:
 
 1. “Choose Apps for ‘Tile’ to Control”: click **Override System Protections**. With **Apps** you would have to pick every app Tile may move.
 2. “Your Mac will not be able to protect your data from ‘Tile’”: click **OK** on each item (scroll down to see them all), then **Allow System & App Protection Override**.
@@ -73,7 +73,7 @@ Identifiers and code comments are mostly in German. Interface texts live in `Res
 
 Tile ist ein Fenstermanager für die macOS-Menüleiste: Fenster auf Layouts, Ränder und Ecken ziehen oder per Tastenkürzel anordnen, mit Snap Assist, gemeinsamen Fugen und festen Plätzen für Apps.
 
-Voraussetzung ist macOS 14 oder neuer. Bauen und installieren: `./scripts/baue.sh --installieren`. Danach unter Systemeinstellungen → Datenschutz & Sicherheit → Bedienungshilfen den Schalter bei „Tile“ einschalten. Ab macOS 27 heißt die Liste „Umgehen von Schutzfunktionen für System und Apps“ und macOS warnt deutlich: „Schutzfunktionen des Systems umgehen“ wählen, jeden Punkt mit „OK“ bestätigen und am Ende erlauben. Die Warnung beschreibt, was die Freigabe technisch ermöglicht. Tile bewegt damit Fenster und enthält keinen Netzwerkcode.
+Voraussetzung ist macOS 14 oder neuer. Bauen und installieren: `./scripts/baue.sh --installieren`. Danach unter Systemeinstellungen → Datenschutz & Sicherheit → Bedienungshilfen den Schalter bei „Tile“ einschalten. Ab macOS 27.3 heißt die Liste „Umgehen von Schutzfunktionen für System und Apps“ und macOS warnt deutlich: „Schutzfunktionen des Systems umgehen“ wählen, jeden Punkt mit „OK“ bestätigen und am Ende erlauben. Die Warnung beschreibt, was die Freigabe technisch ermöglicht. Tile bewegt damit Fenster und enthält keinen Netzwerkcode.
 
 Die Oberfläche ist englisch, auf einem deutsch eingestellten Mac deutsch.
 

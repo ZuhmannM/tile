@@ -25,7 +25,7 @@ later and runs on Apple silicon and Intel.
 3. Set up – a window guides you through it
    – “Allow Access…” → turn on “Tile” in the “Accessibility” list. This lets Tile
      move windows.
-     On macOS 27 the list is called “System & App Protection Override”, and macOS
+     On macOS 27.3 and later the list is called “System & App Protection Override”, and macOS
      warns you strongly. Click “Override System Protections”, then “OK” on each
      item (scroll down), then “Allow System & App Protection Override”.
      The warning describes what this permission makes possible for any app,
