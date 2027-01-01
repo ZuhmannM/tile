@@ -25,6 +25,12 @@ later and runs on Apple silicon and Intel.
 3. Set up – a window guides you through it
    – “Allow Access…” → turn on “Tile” in the “Accessibility” list. This lets Tile
      move windows.
+     On macOS 27 the list is called “System & App Protection Override”, and macOS
+     warns you strongly. Click “Override System Protections”, then “OK” on each
+     item (scroll down), then “Allow System & App Protection Override”.
+     The warning describes what this permission makes possible for any app,
+     including changing and deleting data. Tile uses it to move and resize
+     windows. It has no networking code and sends nothing anywhere.
    – Leave “Launch at Login” on.
    Tile then sits in the menu bar (the icon with two windows).
 

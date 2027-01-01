@@ -25,6 +25,13 @@ Apple-Chip und Intel.
 3. Einrichten – ein Fenster führt dich durch
    – „Zugriff erlauben …“ → in der Liste „Bedienungshilfen“ den Schalter bei
      „Tile“ einschalten. Damit darf Tile Fenster verschieben.
+     Ab macOS 27 heißt die Liste „Umgehen von Schutzfunktionen für System und
+     Apps“ und macOS warnt deutlich. Klick „Schutzfunktionen des Systems
+     umgehen“, dann bei jedem Punkt „OK“ (nach unten scrollen), dann „Umgehen der
+     Schutzfunktionen für System und Apps erlauben“.
+     Die Warnung beschreibt, was diese Freigabe bei jeder App möglich macht, auch
+     Daten ändern und löschen. Tile verschiebt damit Fenster und ändert ihre
+     Größe. Es hat keinen Netzwerkcode und verschickt nichts.
    – „Bei der Anmeldung starten“ an lassen.
    Danach sitzt Tile oben in der Menüleiste (Symbol mit zwei Fenstern).
 
